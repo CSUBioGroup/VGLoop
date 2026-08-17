@@ -1,0 +1,29 @@
+﻿profile: mes_imputed
+dataset: mes
+genome: mm10
+contact_mode: imputed
+resolution:
+  coarse: 100000
+  fine: 10000
+chromosomes:
+  train: [chr1, chr2, chr3, chr4, chr5, chr6, chr7, chr8, chr9, chr10]
+  val: [chr11, chr12, chr13, chr14, chr15, chr16, chr17, chr18, chr19]
+  all: [chr1, chr2, chr3, chr4, chr5, chr6, chr7, chr8, chr9, chr10, chr11, chr12, chr13, chr14, chr15, chr16, chr17, chr18, chr19]
+labels:
+  ES: /path/to/mES/ES.bedpe
+features:
+  mode: seq_kmer_motif
+  k: 3
+  seq_dim: 128
+paths:
+  raw_coarse_scool: /path/to/nagano_100kb_filtered.scool
+  raw_fine_scool: /path/to/nagano_10kb_filtered.scool
+  fasta: /path/to/mm10.fa
+  seq_cache_dir: /path/to/mES/seq_embedding_cache
+  kmer_feature: /path/to/mm10.10kb.kmer.csv
+  motif_feature: /path/to/CTCF_mm10.10kb.input.csv
+  output_dir: outputs/mes_imputed
+  model_dir: models/mes_imputed
+runtime:
+  device: cuda
+  workers: 4

@@ -1,0 +1,21 @@
+# Publication operating points for final Native consensus call sets.
+# The scGSLoop threshold is used only to derive matched retention fractions.
+reference_operating_point:
+  method: scGSLoop
+  score_threshold: 0.5
+
+hPFC:
+  assembly: hg19
+  matched_single_cell_fraction: 0.1572511295743097
+  vgloop_single_cell_rule: "score > 0.596950"
+  consensus_rule: "score > cell-type-specific 98.5th percentile"
+  final_labels: 15
+  final_calls: 413608
+
+mES:
+  assembly: mm10
+  matched_single_cell_fraction: 0.12927563315917112
+  vgloop_single_cell_rule: "score > 0.947430"
+  consensus_rule: "score > 97.35th percentile"
+  final_labels: 1
+  final_calls: 58594

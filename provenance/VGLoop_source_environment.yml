@@ -1,0 +1,37 @@
+name: scloop
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Conda packages: exact version and build from the reference environment.
+  - python=3.8.20=h4a871b0_2_cpython
+  - pip=24.3.1
+  - h5py=3.11.0=nompi_py38h55b5aab_102
+  - numpy=1.24.4=py38h59b608b_0
+  - pandas=2.0.3=py38h01efb38_1
+  - scipy=1.10.1=py38h32ae08f_1
+  - matplotlib=3.7.3=py38h578d9bd_0
+  - tqdm=4.67.1=pyhd8ed1ab_0
+  - pyfaidx=0.9.0.3=pyhdfd78af_0
+  - joblib=1.1.0
+  - pip:
+      # PyTorch CUDA 11.7 wheels are hosted on the PyTorch index.
+      - --extra-index-url https://download.pytorch.org/whl/cu117
+      - torch==1.13.1+cu117
+      - torch-geometric==2.6.1
+      - torchmetrics==1.5.2
+      - cooler==0.9.3
+      - h5py==3.11.0
+      - numpy==1.23.5
+      - pandas==1.5.3
+      - scipy==1.10.1
+      - matplotlib==3.5.3
+      - tqdm==4.64.0
+      - pyfaidx==0.9.0.3
+      - joblib==1.4.2
+      - scikit-learn==1.1.2
+      - pyfastx==0.8.4
+      - kcounter==0.1.1
+      - tensorboard==2.14.0
+      - positional-encodings==6.0.3

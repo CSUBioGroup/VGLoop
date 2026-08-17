@@ -1,0 +1,44 @@
+﻿# INACTIVE_PROFILE: hpfc_raw
+#
+# The hPFC raw workflow is retained as an annotated optional template, not as
+# the active public training path. The public release is anchored on the mES
+# imputed workflow because it is the primary manuscript pipeline and has the
+# complete Stage-I imputation plus Stage-II loop-calling training sequence.
+#
+# To reactivate hPFC after the required data are deposited, copy this file to
+# an untracked local file such as configs/hpfc_raw.local.yaml, uncomment the
+# block below, replace every /path/to/... value, and run with --allow-optional.
+# Formal hPFC runs use contact_mode: raw and skip Stage-I imputation.
+#
+# profile: hpfc_raw
+# dataset: hpfc
+# genome: hg19
+# contact_mode: raw
+# resolution:
+#   coarse: 100000
+#   fine: 10000
+# chromosomes:
+#   train: [chr1, chr2, chr3, chr4, chr5, chr6, chr7, chr8, chr9, chr10, chr11, chr12, chr13, chr14, chr15]
+#   val: [chr16, chr17, chr18, chr19, chr20, chr21, chr22]
+#   all: [chr1, chr2, chr3, chr4, chr5, chr6, chr7, chr8, chr9, chr10, chr11, chr12, chr13, chr14, chr15, chr16, chr17, chr18, chr19, chr20, chr21, chr22]
+# labels:
+#   MG: /path/to/hPFC/MG.bedpe
+#   ODC: /path/to/hPFC/ODC.bedpe
+#   Neuron: /path/to/hPFC/Neuron.bedpe
+# features:
+#   mode: seq_kmer_motif
+#   k: 3
+#   seq_dim: 128
+# paths:
+#   raw_coarse_scool: /path/to/lee_100kb_filtered.scool
+#   raw_fine_scool: /path/to/lee_10kb_filtered.scool
+#   fasta: /path/to/hg19.fa
+#   seq_cache_dir: /path/to/hPFC/seq_embedding_cache
+#   kmer_feature: /path/to/hg19.10kb.kmer.csv
+#   motif_feature: /path/to/CTCF_hg19.10kb.input.csv
+#   genome_region_filter: /path/to/hg19_filter_regions.txt
+#   output_dir: outputs/hpfc_raw
+#   model_dir: models/hpfc_raw
+# runtime:
+#   device: cuda
+#   workers: 4

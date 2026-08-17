@@ -1,0 +1,19 @@
+﻿# Copy this file to paths.local.yaml and replace placeholders with local paths.
+# Do not commit paths.local.yaml to GitHub.
+models:
+  mes_imputed_checkpoint: /path/to/model.pt
+  mes_imputed_loopcaller_json: /path/to/model_loopcaller.json
+  # Optional inactive hPFC raw workflow. Uncomment only after reactivating
+  # configs/hpfc_raw.yaml in an untracked local copy.
+  # hpfc_raw_checkpoint: /path/to/model.pt
+  # hpfc_raw_loopcaller_json: /path/to/model_loopcaller.json
+
+data:
+  mes_10kb_scool: /path/to/nagano_10kb_filtered.scool
+  mes_100kb_scool: /path/to/nagano_100kb_filtered.scool
+  mm10_fasta: /path/to/mm10.fa
+  feature_root: /path/to/graph_features
+  # Optional inactive hPFC raw workflow paths.
+  # hpfc_10kb_scool: /path/to/lee_10kb_filtered.scool
+  # hpfc_100kb_scool: /path/to/lee_100kb_filtered.scool
+  # hg19_fasta: /path/to/hg19.fa
