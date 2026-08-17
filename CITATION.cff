@@ -1,0 +1,17 @@
+﻿cff-version: 1.2.0
+title: VGLoop
+type: software
+message: "If you use VGLoop, please cite the associated Genome Biology article and this archived software release."
+authors:
+  - family-names: "TBD"
+    given-names: "VGLoop authors"
+version: 0.1.0
+date-released: 2026-08-15
+repository-code: "https://github.com/<ORG>/VGLoop"
+doi: "10.5281/zenodo.TBD"
+license: MIT
+keywords:
+  - single-cell Hi-C
+  - chromatin loops
+  - graph neural networks
+  - genome biology

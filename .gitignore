@@ -1,0 +1,31 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Local data and generated outputs
+data/
+models/
+outputs/
+results/
+preds/
+intermediate/
+*.scool
+*.cool
+*.mcool
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.fa
+*.fasta
+*.bw
+*.bigWig
+*.bedpe.gz
+
+# Keep lightweight examples only
+!examples/
+!examples/smoke_test/

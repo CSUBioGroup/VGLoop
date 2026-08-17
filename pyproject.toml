@@ -1,0 +1,44 @@
+﻿[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vgloop"
+version = "0.1.0"
+description = "Graph-learning workflow for regulatory loop detection from single-cell Hi-C."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+authors = [{name = "VGLoop authors"}]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-learn",
+  "matplotlib",
+  "tqdm",
+  "h5py",
+  "cooler",
+  "pyfaidx",
+  "pyfastx",
+  "kcounter",
+  "joblib",
+  "torch",
+  "torch-geometric",
+  "torchmetrics",
+  "tensorboard",
+  "positional-encodings",
+  "pyyaml"
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+vgloop = "vgloop.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vgloop*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
